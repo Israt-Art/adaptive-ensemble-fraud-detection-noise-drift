@@ -1,0 +1,59 @@
+{
+  "scenario": "E5_combined_and_E7_ablation",
+  "models": {
+    "logistic_regression": {
+      "tp": 165,
+      "fp": 245,
+      "tn": 20461,
+      "fn": 379
+    },
+    "random_forest": {
+      "tp": 114,
+      "fp": 21,
+      "tn": 20685,
+      "fn": 430
+    },
+    "xgboost": {
+      "tp": 151,
+      "fp": 38,
+      "tn": 20668,
+      "fn": 393
+    },
+    "lightgbm": {
+      "tp": 162,
+      "fp": 36,
+      "tn": 20670,
+      "fn": 382
+    },
+    "catboost": {
+      "tp": 149,
+      "fp": 58,
+      "tn": 20648,
+      "fn": 395
+    },
+    "static_equal_ensemble": {
+      "tp": 143,
+      "fp": 31,
+      "tn": 20675,
+      "fn": 401
+    },
+    "adaptive_ensemble": {
+      "tp": 476,
+      "fp": 175,
+      "tn": 20531,
+      "fn": 68
+    },
+    "ablation_retrain_only": {
+      "tp": 474,
+      "fp": 143,
+      "tn": 20563,
+      "fn": 70
+    },
+    "ablation_weighting_only": {
+      "tp": 145,
+      "fp": 36,
+      "tn": 20670,
+      "fn": 399
+    }
+  }
+}
