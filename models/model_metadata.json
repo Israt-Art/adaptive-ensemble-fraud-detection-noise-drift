@@ -1,0 +1,111 @@
+{
+  "project_title": "Adaptive Ensemble Learning for Financial Fraud Detection Under Data Noise and Concept Drift",
+  "generated_at_utc": "2026-12-24T06:13:15.887217+00:00",
+  "dataset_scale": "default",
+  "random_state": 42,
+  "n_samples_per_stream": 25000,
+  "n_batches": 20,
+  "domain_features": [
+    "transaction_amount",
+    "time_since_last_tx",
+    "tx_frequency_1h",
+    "tx_frequency_24h",
+    "distance_from_home",
+    "merchant_risk_score",
+    "device_trust_score",
+    "is_foreign_tx",
+    "is_high_risk_country",
+    "account_age_days",
+    "amount_to_avg_ratio"
+  ],
+  "engineered_features": [
+    "transaction_amount",
+    "time_since_last_tx",
+    "tx_frequency_1h",
+    "tx_frequency_24h",
+    "distance_from_home",
+    "merchant_risk_score",
+    "device_trust_score",
+    "is_foreign_tx",
+    "is_high_risk_country",
+    "account_age_days",
+    "amount_to_avg_ratio",
+    "missing_feature_count",
+    "log_tx_amount",
+    "log_time_since_last",
+    "tx_velocity_ratio",
+    "amount_per_freq_1h",
+    "risk_trust_gap",
+    "foreign_high_risk_flag"
+  ],
+  "ensemble_base_models": [
+    "random_forest",
+    "xgboost",
+    "lightgbm",
+    "catboost"
+  ],
+  "final_adaptive_weights": {
+    "random_forest": 0.452,
+    "xgboost": 0.0538,
+    "lightgbm": 0.4403,
+    "catboost": 0.0538
+  },
+  "adaptive_decision_threshold": 0.4217,
+  "static_decision_threshold": 0.7264,
+  "e5_headline_metrics": {
+    "adaptive_ensemble": {
+      "experiment": "E5_combined",
+      "model": "adaptive_ensemble",
+      "mean_pr_auc": 0.9044,
+      "std_pr_auc": 0.18681,
+      "mean_f1": 0.79963,
+      "mean_precision": 0.7802,
+      "mean_recall": 0.875,
+      "mean_roc_auc": 0.9785,
+      "total_tp": 476,
+      "total_fp": 175,
+      "total_tn": 20531,
+      "total_fn": 68,
+      "drift_triggers": 2,
+      "retrain_events": 4
+    },
+    "static_equal_ensemble": {
+      "experiment": "E5_combined",
+      "model": "static_equal_ensemble",
+      "mean_pr_auc": 0.40165,
+      "std_pr_auc": 0.33094,
+      "mean_f1": 0.30388,
+      "mean_precision": 0.59396,
+      "mean_recall": 0.26287,
+      "mean_roc_auc": 0.844,
+      "total_tp": 143,
+      "total_fp": 31,
+      "total_tn": 20675,
+      "total_fn": 401,
+      "drift_triggers": 0,
+      "retrain_events": 0
+    },
+    "logistic_regression": {
+      "experiment": "E5_combined",
+      "model": "logistic_regression",
+      "mean_pr_auc": 0.3284,
+      "std_pr_auc": 0.33703,
+      "mean_f1": 0.29997,
+      "mean_precision": 0.32244,
+      "mean_recall": 0.30331,
+      "mean_roc_auc": 0.79598,
+      "total_tp": 165,
+      "total_fp": 245,
+      "total_tn": 20461,
+      "total_fn": 379,
+      "drift_triggers": 0,
+      "retrain_events": 0
+    }
+  },
+  "figures": [
+    "pr_auc_timeline.png",
+    "weights_evolution.png",
+    "e1_e7_comparison.png"
+  ],
+  "elapsed_seconds": 201.53
+}
