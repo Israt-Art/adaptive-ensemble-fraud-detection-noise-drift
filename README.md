@@ -125,7 +125,23 @@ uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 
 Then open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser.
 
+
+
 ### Interactive Dashboard Preview
+
+#### 1. Executive Summary & E5 Combined Stress-Test KPIs
+<img width="1885" height="785" alt="image" src="https://github.com/user-attachments/assets/761380c5-5769-4a3b-92a2-471e79c74258" />
+
+
+#### 2. Prequential Performance & Dynamic Base-Learner Weight Evolution
+<!-- এখানে কার্সার রেখে ২য় ক্রপ করা ছবিটি (Ensemble Dynamics) Ctrl + V দিয়ে পেস্ট করো -->
+
+#### 3. Interactive Transaction Fraud Tester & XAI Risk Drivers
+<!-- এখানে কার্সার রেখে ৩য় ক্রপ করা ছবিটি (Interactive Fraud Tester) Ctrl + V দিয়ে পেস্ট করো -->
+
+#### 4. E1–E7 Benchmark Performance Across Noise & Drift Regimes
+![E1-E7 Benchmark Comparison](reports/figures/e1_e7_comparison.png)
+
 
 
 ### Available API Endpoints
