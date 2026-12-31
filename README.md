@@ -131,7 +131,8 @@ Then open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser.
 
 #### 1. Executive Summary & E5 Combined Stress-Test KPIs
 
-<img width="1885" height="785" alt="image" src="https://github.com/user-attachments/assets/761380c5-5769-4a3b-92a2-471e79c74258" />
+<img width="1829" height="779" alt="image" src="https://github.com/user-attachments/assets/0bedb235-aa0e-48be-b7fa-0d407d05550d" />
+
 
 
 #### 2. Prequential Performance & Dynamic Base-Learner Weight Evolution
