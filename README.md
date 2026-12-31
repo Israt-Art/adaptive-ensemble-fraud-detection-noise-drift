@@ -140,9 +140,12 @@ Then open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser.
 
 
 #### 3. Interactive Transaction Fraud Tester & XAI Risk Drivers
-<!-- এখানে কার্সার রেখে ৩য় ক্রপ করা ছবিটি (Interactive Fraud Tester) Ctrl + V দিয়ে পেস্ট করো -->
+
+<img width="1297" height="928" alt="image" src="https://github.com/user-attachments/assets/4f299985-e6e0-4c21-888f-b6b49dad2e6e" />
+
 
 #### 4. E1–E7 Benchmark Performance Across Noise & Drift Regimes
+
 ![E1-E7 Benchmark Comparison](reports/figures/e1_e7_comparison.png)
 
 
