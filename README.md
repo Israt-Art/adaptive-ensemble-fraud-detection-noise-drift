@@ -125,6 +125,9 @@ uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 
 Then open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser.
 
+### Interactive Dashboard Preview
+
+
 ### Available API Endpoints
 - `GET /` — Interactive analytical dashboard UI
 - `GET /api/health` — Server and model checkpoint status
